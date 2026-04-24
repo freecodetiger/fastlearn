@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fastlearn"
+  short_description: "中文优先的面试级快速学习"
+  default_prompt: "Use $fastlearn to learn a computer-science topic to interview-passing depth with Chinese-first Obsidian notes."
